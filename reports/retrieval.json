@@ -1,0 +1,96 @@
+{
+  "k": 100,
+  "sample_queries_per_locale": 1000,
+  "locales": {
+    "us": {
+      "catalogue_products": 482105,
+      "queries": 1000,
+      "recall": {
+        "bm25": {
+          "@10": 0.2768,
+          "@100": 0.5493
+        },
+        "neural_exact": {
+          "@10": 0.1444,
+          "@100": 0.3621
+        },
+        "neural_hnsw": {
+          "@10": 0.1417,
+          "@100": 0.3499
+        },
+        "hybrid_bm25_hnsw": {
+          "@10": 0.2496,
+          "@100": 0.5567
+        }
+      },
+      "latency_ms_per_query_single_thread": {
+        "bm25_sparse": 20.03,
+        "faiss_flat": 1.63,
+        "faiss_hnsw": 0.265
+      },
+      "hnsw_build_seconds": 72.6,
+      "hnsw_top100_overlap_with_exact_search": 0.9269,
+      "index_mb": 235.4
+    },
+    "es": {
+      "catalogue_products": 167761,
+      "queries": 1000,
+      "recall": {
+        "bm25": {
+          "@10": 0.2806,
+          "@100": 0.5527
+        },
+        "neural_exact": {
+          "@10": 0.1317,
+          "@100": 0.3063
+        },
+        "neural_hnsw": {
+          "@10": 0.1249,
+          "@100": 0.288
+        },
+        "hybrid_bm25_hnsw": {
+          "@10": 0.2412,
+          "@100": 0.5403
+        }
+      },
+      "latency_ms_per_query_single_thread": {
+        "bm25_sparse": 5.74,
+        "faiss_flat": 0.72,
+        "faiss_hnsw": 0.19
+      },
+      "hnsw_build_seconds": 21.8,
+      "hnsw_top100_overlap_with_exact_search": 0.9063,
+      "index_mb": 81.9
+    },
+    "jp": {
+      "catalogue_products": 233850,
+      "queries": 1000,
+      "recall": {
+        "bm25": {
+          "@10": 0.3174,
+          "@100": 0.5904
+        },
+        "neural_exact": {
+          "@10": 0.1057,
+          "@100": 0.233
+        },
+        "neural_hnsw": {
+          "@10": 0.0946,
+          "@100": 0.2106
+        },
+        "hybrid_bm25_hnsw": {
+          "@10": 0.2516,
+          "@100": 0.5577
+        }
+      },
+      "latency_ms_per_query_single_thread": {
+        "bm25_sparse": 8.86,
+        "faiss_flat": 0.91,
+        "faiss_hnsw": 0.198
+      },
+      "hnsw_build_seconds": 29.4,
+      "hnsw_top100_overlap_with_exact_search": 0.867,
+      "index_mb": 114.2
+    }
+  }
+}

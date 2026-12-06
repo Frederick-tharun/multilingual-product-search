@@ -1,0 +1,38 @@
+{
+  "ltr_lexical": {
+    "best_iteration": 165,
+    "val_ndcg": 0.8354,
+    "top_features_by_gain": {
+      "bm25_all_z": 0.2504,
+      "bm25_title_z": 0.1299,
+      "bm25_all_gap": 0.0688,
+      "title_len": 0.0636,
+      "bm25_title_gap": 0.0628,
+      "bm25_title": 0.0621,
+      "bm25_all": 0.0589,
+      "bm25_bullets": 0.0462,
+      "overlap_title": 0.0381,
+      "overlap_all": 0.038,
+      "bm25_title_rank": 0.0351,
+      "bm25_brand": 0.0302
+    }
+  },
+  "ltr_full": {
+    "best_iteration": 97,
+    "val_ndcg": 0.8469,
+    "top_features_by_gain": {
+      "bm25_all_z": 0.2309,
+      "nn_gain_z": 0.1245,
+      "bm25_title_z": 0.0784,
+      "p_C": 0.0463,
+      "overlap_all": 0.0401,
+      "title_len": 0.0379,
+      "bm25_all_gap": 0.0342,
+      "nn_gain_gap": 0.0311,
+      "nn_cos_z": 0.0286,
+      "bm25_title": 0.0251,
+      "nn_cos": 0.0251,
+      "bm25_title_gap": 0.0234
+    }
+  }
+}

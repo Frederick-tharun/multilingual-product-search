@@ -1,0 +1,193 @@
+{
+  "overall": {
+    "random": {
+      "ndcg": 0.7512,
+      "mrr_exact": 0.6204
+    },
+    "bm25_all": {
+      "ndcg": 0.8307,
+      "mrr_exact": 0.7704
+    },
+    "nn_cos": {
+      "ndcg": 0.8204,
+      "mrr_exact": 0.7486
+    },
+    "nn_gain": {
+      "ndcg": 0.8273,
+      "mrr_exact": 0.7628
+    },
+    "ltr_lexical": {
+      "ndcg": 0.8369,
+      "mrr_exact": 0.7831
+    },
+    "ltr_full": {
+      "ndcg": 0.8494,
+      "mrr_exact": 0.8067
+    }
+  },
+  "by_locale": {
+    "es": {
+      "random": 0.7382,
+      "bm25_all": 0.8195,
+      "nn_cos": 0.8128,
+      "nn_gain": 0.8213,
+      "ltr_lexical": 0.8292,
+      "ltr_full": 0.843,
+      "queries": 2417
+    },
+    "jp": {
+      "random": 0.7712,
+      "bm25_all": 0.8585,
+      "nn_cos": 0.8384,
+      "nn_gain": 0.8451,
+      "ltr_lexical": 0.864,
+      "ltr_full": 0.8718,
+      "queries": 3123
+    },
+    "us": {
+      "random": 0.7454,
+      "bm25_all": 0.8239,
+      "nn_cos": 0.8161,
+      "nn_gain": 0.8228,
+      "ltr_lexical": 0.8293,
+      "ltr_full": 0.8433,
+      "queries": 8956
+    }
+  },
+  "by_source": {
+    "behavioral": {
+      "random": 0.7778,
+      "bm25_all": 0.8523,
+      "nn_cos": 0.8329,
+      "nn_gain": 0.8383,
+      "ltr_lexical": 0.8555,
+      "ltr_full": 0.8592,
+      "queries": 851
+    },
+    "negations": {
+      "random": 0.7113,
+      "bm25_all": 0.7897,
+      "nn_cos": 0.7922,
+      "nn_gain": 0.7968,
+      "ltr_lexical": 0.7973,
+      "ltr_full": 0.8085,
+      "queries": 1763
+    },
+    "other": {
+      "random": 0.7546,
+      "bm25_all": 0.8341,
+      "nn_cos": 0.8235,
+      "nn_gain": 0.831,
+      "ltr_lexical": 0.8407,
+      "ltr_full": 0.8545,
+      "queries": 10637
+    },
+    "parse_pattern": {
+      "random": 0.7596,
+      "bm25_all": 0.8449,
+      "nn_cos": 0.8242,
+      "nn_gain": 0.8325,
+      "ltr_lexical": 0.8502,
+      "ltr_full": 0.8578,
+      "queries": 1215
+    }
+  },
+  "tests": [
+    {
+      "a": "bm25_all",
+      "b": "nn_gain",
+      "delta": -0.0033,
+      "ci95": [
+        -0.005610342204852334,
+        -0.0011336189353171988
+      ],
+      "p_value": 0.997,
+      "queries": 14496,
+      "wins": 6945,
+      "losses": 7370
+    },
+    {
+      "a": "bm25_all",
+      "b": "ltr_lexical",
+      "delta": 0.0062,
+      "ci95": [
+        0.00472038190393265,
+        0.007596100711671629
+      ],
+      "p_value": 0.0,
+      "queries": 14496,
+      "wins": 7458,
+      "losses": 6356
+    },
+    {
+      "a": "ltr_lexical",
+      "b": "ltr_full",
+      "delta": 0.0125,
+      "ci95": [
+        0.011065122387589912,
+        0.013936640910600897
+      ],
+      "p_value": 0.0,
+      "queries": 14496,
+      "wins": 7830,
+      "losses": 6065
+    },
+    {
+      "a": "bm25_all",
+      "b": "ltr_full",
+      "delta": 0.0187,
+      "ci95": [
+        0.017075579101102068,
+        0.020278056285061897
+      ],
+      "p_value": 0.0,
+      "queries": 14496,
+      "wins": 8248,
+      "losses": 5739
+    }
+  ],
+  "classification": {
+    "accuracy": 0.4897836627791172,
+    "f1": {
+      "I": 0.30521665708097256,
+      "C": 0.1678033462538639,
+      "S": 0.34134451996601534,
+      "E": 0.6195131903140251
+    },
+    "macro_f1": 0.3584694284037192
+  },
+  "multilingual_vs_monolingual": {
+    "us": {
+      "mono": 0.8231,
+      "multi": 0.8228,
+      "delta": -0.0004,
+      "ci95": [
+        -0.0026,
+        0.0016
+      ],
+      "p_value": 0.633
+    },
+    "es": {
+      "mono": 0.819,
+      "multi": 0.8213,
+      "delta": 0.0023,
+      "ci95": [
+        -0.0019,
+        0.0061
+      ],
+      "p_value": 0.133
+    },
+    "jp": {
+      "mono": 0.8424,
+      "multi": 0.8451,
+      "delta": 0.0027,
+      "ci95": [
+        -0.0007,
+        0.0059
+      ],
+      "p_value": 0.054
+    }
+  },
+  "test_queries": 14496,
+  "test_pairs": 336373
+}

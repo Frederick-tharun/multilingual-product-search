@@ -1,0 +1,52 @@
+{
+  "tag": "mono_jp",
+  "locales": [
+    "jp"
+  ],
+  "config": {
+    "n_buckets": 524288,
+    "dim": 128,
+    "hidden": 256,
+    "dropout": 0.1,
+    "max_features": 256,
+    "shared_tower": false
+  },
+  "train": {
+    "pairs": 287823,
+    "queries": 12076,
+    "extra_large_version_queries": true,
+    "epochs": 3,
+    "batch_size": 512,
+    "lr_emb": 0.003,
+    "lr_dense": 0.001,
+    "ce_weight": 1.0,
+    "token_dropout": 0.2
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.0391,
+      "val_ndcg_cos": 0.8434,
+      "val_ndcg_head": 0.8414,
+      "val_acc": 0.5166,
+      "seconds": 38.5
+    },
+    {
+      "epoch": 2,
+      "loss": 0.6276,
+      "val_ndcg_cos": 0.8526,
+      "val_ndcg_head": 0.8416,
+      "val_acc": 0.5221,
+      "seconds": 42.2
+    },
+    {
+      "epoch": 3,
+      "loss": 0.377,
+      "val_ndcg_cos": 0.8518,
+      "val_ndcg_head": 0.8346,
+      "val_acc": 0.5006,
+      "seconds": 43.0
+    }
+  ],
+  "best_val_ndcg_head": 0.8416
+}

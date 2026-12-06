@@ -1,0 +1,17 @@
+# Data and trained artefacts (rebuild with `make all`)
+data/raw/
+artifacts/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

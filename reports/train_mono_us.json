@@ -1,0 +1,52 @@
+{
+  "tag": "mono_us",
+  "locales": [
+    "us"
+  ],
+  "config": {
+    "n_buckets": 524288,
+    "dim": 128,
+    "hidden": 256,
+    "dropout": 0.1,
+    "max_features": 256,
+    "shared_tower": false
+  },
+  "train": {
+    "pairs": 1309795,
+    "queries": 70769,
+    "extra_large_version_queries": true,
+    "epochs": 3,
+    "batch_size": 512,
+    "lr_emb": 0.003,
+    "lr_dense": 0.001,
+    "ce_weight": 1.0,
+    "token_dropout": 0.2
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.832,
+      "val_ndcg_cos": 0.8235,
+      "val_ndcg_head": 0.8245,
+      "val_acc": 0.4841,
+      "seconds": 176.8
+    },
+    {
+      "epoch": 2,
+      "loss": 0.532,
+      "val_ndcg_cos": 0.8229,
+      "val_ndcg_head": 0.8267,
+      "val_acc": 0.4909,
+      "seconds": 163.9
+    },
+    {
+      "epoch": 3,
+      "loss": 0.3753,
+      "val_ndcg_cos": 0.8222,
+      "val_ndcg_head": 0.8221,
+      "val_acc": 0.4853,
+      "seconds": 151.3
+    }
+  ],
+  "best_val_ndcg_head": 0.8267
+}
