@@ -179,6 +179,16 @@ reports/         results.json/md, retrieval.json, bench.json, ltr.json, train_*.
 scripts/         download_data.sh, make_figures.py
 ```
 
+## Hard-negative experiment preparation
+
+After data preparation and lexical feature generation, mine high-BM25 products explicitly labeled Irrelevant for training queries:
+
+```bash
+python -m prodsearch.hard_negatives --max-per-query 3
+```
+
+This writes a new `artifacts/hard_negatives.parquet`, without modifying the original data, scores or reports. It mirrors the early-stopping split, excludes held-out query IDs and normalized text, and excludes products with conflicting known positive labels. Only existing human-labeled examples are selected; unjudged catalogue results are not assumed irrelevant. The candidate miner is unit-tested with synthetic data. It has not yet been incorporated into model training, and no retrieval accuracy gain is claimed.
+
 ## What I would improve next
 
 - **Start the neural model from a pretrained multilingual transformer** and distil it into the two towers for serving. Everything here is trained from scratch on CPU, which keeps the neural model close to BM25 on its own.
